@@ -1,0 +1,137 @@
+#EXTM3U x-tvg-url="https://epg.ihomemix.com/epg-cn.xml"
+#EXTINF:-1 tvg-id="RTHKTV32.hk" tvg-name="RTHK 32 港台電視32" tvg-chno="1007" tvg-logo="https://epg.ihomemix.com/logo/RTHK32.png" group-title="Hong Kong 香港",RTHK 32 港台電視32
+https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/master.m3u8
+#EXTINF:-1 tvg-id="PhoenixInfoNewsChannel.hk" tvg-name="Phoenix InfoNews 凤凰资讯" tvg-chno="1008" tvg-logo="https://live.fanmingming.com/tv/fenghuangzixun.png" group-title="Hong Kong 香港",Phoenix InfoNews 凤凰资讯
+http://playtv-live.ifeng.com/live/06OLEEWQKN4.m3u8
+#EXTINF:-1 tvg-id="PhoenixChineseChannel.hk" tvg-name="Phoenix Chinese 凤凰卫视" tvg-chno="1009" tvg-logo="https://live.fanmingming.com/tv/fenghuangzhongwen.png" group-title="Hong Kong 香港",Phoenix Chinese 凤凰卫视
+http://playtv-live.ifeng.com/live/06OLEGEGM4G.m3u8
+#EXTINF:-1 tvg-id="PhoenixHongKongChannel.hk" tvg-name="Phoenix Hong Kong 凤凰香港" tvg-chno="1010" tvg-logo="https://live.fanmingming.com/tv/%E5%87%A4%E5%87%B0%E9%A6%99%E6%B8%AF.png" group-title="Hong Kong 香港",Phoenix Hong Kong 凤凰香港
+http://223.110.245.136/PLTV/3/224/3221226975/index.m3u8
+#EXTINF:-1 tvg-id="RTHKTV31.hk" tvg-name="RTHK 31 港台電視31" tvg-chno="1012" tvg-logo="https://epg.ihomemix.com/logo/RTHK31.png" group-title="Hong Kong 香港",RTHK 31 港台電視31
+https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
+#EXTINF:-1 tvg-id="HOYInfotainment.hk" tvg-name="HOY 78 資訊台" tvg-chno="1023" group-title="Hong Kong 香港",HOY 78 資訊台
+https://hoytv-live-stream.hoy.tv/ch78/index.m3u8
+#EXTINF:-1 tvg-id="HongKongInternationalBusinessChannel.hk" tvg-name="HKIBC / HOY 76 國際財經台" tvg-chno="1029" group-title="Hong Kong 香港",HKIBC / HOY 76 國際財經台
+https://hoytv-live-stream.hoy.tv/ch76/index-fhd.m3u8
+#EXTINF:-1 tvg-id="HOYTV.hk" tvg-name="HOY TV 77 香港開電視" tvg-chno="1032" tvg-logo="https://i.imgur.com/NfVZPTT.png" group-title="Hong Kong 香港",HOY TV 77 香港開電視
+https://hoytv-live-stream.hoy.tv/ch77/index.m3u8
+#EXTINF:-1 tvg-id="HKSTV.hk" tvg-name="HKSTV 香港衛視" tvg-chno="1033" tvg-logo="https://i.imgur.com/UhwlxwL.png" group-title="Hong Kong 香港",HKSTV 香港衛視
+http://zhibo.hkstv.tv/livestream/mutfysrq/playlist.m3u8
+#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV-1 综合" tvg-chno="1501" tvg-logo="https://live.fanmingming.com/tv/CCTV1.png" group-title="China 中国 - CCTV",CCTV-1 综合
+https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8
+#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV-2 财经" tvg-chno="1502" tvg-logo="https://live.fanmingming.com/tv/CCTV2.png" group-title="China 中国 - CCTV",CCTV-2 财经
+http://39.134.24.162/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226224/index.m3u8
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV-3 综艺" tvg-chno="1503" tvg-logo="https://live.fanmingming.com/tv/CCTV3.png" group-title="China 中国 - CCTV",CCTV-3 综艺
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226021/index.m3u8
+#EXTINF:-1 tvg-id="CCTV4欧洲" tvg-name="CCTV-4 中文国际 (Europe)" tvg-chno="1504" tvg-logo="https://live.fanmingming.com/tv/CCTV4.png" group-title="China 中国 - CCTV",CCTV-4 中文国际 (Europe)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV-5 体育" tvg-chno="1505" tvg-logo="https://live.fanmingming.com/tv/CCTV5.png" group-title="China 中国 - CCTV",CCTV-5 体育
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226019/index.m3u8
+#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV-5+ 体育赛事" tvg-chno="1506" tvg-logo="https://live.fanmingming.com/tv/CCTV5%2B.png" group-title="China 中国 - CCTV",CCTV-5+ 体育赛事
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225603/index.m3u8
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV-6 电影" tvg-chno="1507" tvg-logo="https://live.fanmingming.com/tv/CCTV6.png" group-title="China 中国 - CCTV",CCTV-6 电影
+http://120.196.232.25:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226699/1.m3u8
+#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV-7 国防军事" tvg-chno="1508" tvg-logo="https://live.fanmingming.com/tv/CCTV7.png" group-title="China 中国 - CCTV",CCTV-7 国防军事
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225733/index.m3u8
+#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV-8 电视剧" tvg-chno="1509" tvg-logo="https://live.fanmingming.com/tv/CCTV8.png" group-title="China 中国 - CCTV",CCTV-8 电视剧
+http://39.134.24.162/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226012/index.m3u8
+#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV-9 纪录" tvg-chno="1510" tvg-logo="https://live.fanmingming.com/tv/CCTV9.png" group-title="China 中国 - CCTV",CCTV-9 纪录
+http://39.134.24.162/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226197/index.m3u8
+#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV-10 科教" tvg-chno="1511" tvg-logo="https://live.fanmingming.com/tv/CCTV10.png" group-title="China 中国 - CCTV",CCTV-10 科教
+http://39.134.24.161/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226189/index.m3u8
+#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV-11 戏曲" tvg-chno="1512" tvg-logo="https://live.fanmingming.com/tv/CCTV11.png" group-title="China 中国 - CCTV",CCTV-11 戏曲
+http://120.196.232.55:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226714/1.m3u8
+#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV-12 社会与法" tvg-chno="1513" tvg-logo="https://live.fanmingming.com/tv/CCTV12.png" group-title="China 中国 - CCTV",CCTV-12 社会与法
+http://120.196.232.51:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226723/1.m3u8
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV-13 新闻" tvg-chno="1514" tvg-logo="https://live.fanmingming.com/tv/CCTV13.png" group-title="China 中国 - CCTV",CCTV-13 新闻
+https://live-play.cctvnews.cctv.com/cctv/merge_cctv13.m3u8
+#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV-14 少儿" tvg-chno="1515" tvg-logo="https://live.fanmingming.com/tv/CCTV14.png" group-title="China 中国 - CCTV",CCTV-14 少儿
+http://120.196.232.27:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226645/1.m3u8
+#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV-15 音乐" tvg-chno="1516" tvg-logo="https://live.fanmingming.com/tv/CCTV15.png" group-title="China 中国 - CCTV",CCTV-15 音乐
+http://39.134.24.162/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225785/index.m3u8
+#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV-16 奥林匹克" tvg-chno="1517" tvg-logo="https://live.fanmingming.com/tv/CCTV16.png" group-title="China 中国 - CCTV",CCTV-16 奥林匹克
+http://39.134.24.162/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226921/index.m3u8
+#EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV-17 农业农村" tvg-chno="1518" tvg-logo="https://live.fanmingming.com/tv/CCTV17.png" group-title="China 中国 - CCTV",CCTV-17 农业农村
+http://120.196.232.43:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226727/1.m3u8
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="Hunan TV 湖南卫视" tvg-chno="1519" tvg-logo="https://live.fanmingming.com/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="China 中国 - regional",Hunan TV 湖南卫视
+http://120.196.232.43:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226698/1.m3u8
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="Zhejiang TV 浙江卫视" tvg-chno="1520" tvg-logo="https://live.fanmingming.com/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="China 中国 - regional",Zhejiang TV 浙江卫视
+http://hw-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="Jiangsu TV 江苏卫视" tvg-chno="1521" tvg-logo="https://live.fanmingming.com/tv/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png" group-title="China 中国 - regional",Jiangsu TV 江苏卫视
+http://39.134.24.166/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226200/index.m3u8
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="Dragon TV 东方卫视" tvg-chno="1522" tvg-logo="https://live.fanmingming.com/tv/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png" group-title="China 中国 - regional",Dragon TV 东方卫视
+http://223.110.245.159/ott.js.chinamobile.com/PLTV/3/224/3221227208/index.m3u8
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="Anhui TV 安徽卫视" tvg-chno="1523" tvg-logo="https://live.fanmingming.com/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" group-title="China 中国 - regional",Anhui TV 安徽卫视
+http://183.207.255.188/live/program/live/ahwshd/4000000/mnf.m3u8
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="Beijing TV 北京卫视" tvg-chno="1524" tvg-logo="https://live.fanmingming.com/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png" group-title="China 中国 - regional",Beijing TV 北京卫视
+http://39.134.24.162/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225796/index.m3u8
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="Tianjin TV 天津卫视" tvg-chno="1525" tvg-logo="https://live.fanmingming.com/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" group-title="China 中国 - regional",Tianjin TV 天津卫视
+http://183.207.255.188/live/program/live/tjwshd/4000000/mnf.m3u8
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="Shandong TV 山东卫视" tvg-chno="1526" tvg-logo="https://live.fanmingming.com/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="China 中国 - regional",Shandong TV 山东卫视
+http://183.207.255.188/live/program/live/sdwshd/4000000/mnf.m3u8
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="Jiangxi TV 江西卫视" tvg-chno="1527" tvg-logo="https://live.fanmingming.com/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="China 中国 - regional",Jiangxi TV 江西卫视
+http://183.207.255.188/live/program/live/jxwshd/4000000/mnf.m3u8
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="Shenzhen TV (4K) 深圳卫视" tvg-chno="1528" tvg-logo="https://live.fanmingming.com/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86.png" group-title="China 中国 - regional",Shenzhen TV (4K) 深圳卫视
+https://livepull-tcms.sztv.com.cn/live/sz4Kpgm.m3u8
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="Hubei TV 湖北卫视" tvg-chno="1529" tvg-logo="https://live.fanmingming.com/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="China 中国 - regional",Hubei TV 湖北卫视
+http://221.2.36.34:8888/newlive/live/hls/34/live.m3u8
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="Liaoning TV 辽宁卫视" tvg-chno="1530" tvg-logo="https://live.fanmingming.com/tv/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png" group-title="China 中国 - regional",Liaoning TV 辽宁卫视
+http://183.207.255.188/live/program/live/lnwshd/4000000/mnf.m3u8
+#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="Heilongjiang TV 黑龙江卫视" tvg-chno="1531" tvg-logo="https://live.fanmingming.com/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="China 中国 - regional",Heilongjiang TV 黑龙江卫视
+http://39.134.24.162/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225802/index.m3u8
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="Guizhou TV 贵州卫视" tvg-chno="1532" tvg-logo="https://live.fanmingming.com/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" group-title="China 中国 - regional",Guizhou TV 贵州卫视
+http://221.2.36.34:8888/newlive/live/hls/29/live.m3u8
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="Sichuan TV 四川卫视" tvg-chno="1533" tvg-logo="https://live.fanmingming.com/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" group-title="China 中国 - regional",Sichuan TV 四川卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SICHUAN-HQ/G_SICHUAN-HQ.m3u8
+#EXTINF:-1 tvg-id="河南卫视" tvg-name="Henan TV 河南卫视" tvg-chno="1534" tvg-logo="https://live.fanmingming.com/tv/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="China 中国 - regional",Henan TV 河南卫视
+http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221226196/index.m3u8
+#EXTINF:-1 tvg-id="云南卫视" tvg-name="Yunnan TV 云南卫视" tvg-chno="1535" tvg-logo="https://live.fanmingming.com/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="China 中国 - regional",Yunnan TV 云南卫视
+https://hwapi.yunshicloud.com/8xughf/e0bx15.m3u8
+#EXTINF:-1 tvg-id="重庆卫视" tvg-name="Chongqing TV 重庆卫视" tvg-chno="1536" tvg-logo="https://live.fanmingming.com/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" group-title="China 中国 - regional",Chongqing TV 重庆卫视
+https://sjlivecdn9.cbg.cn/204912315959/app_2/_definst_/ls_2.stream/chunklist.m3u8
+#EXTINF:-1 tvg-id="河北卫视" tvg-name="Hebei TV 河北卫视" tvg-chno="1537" tvg-logo="https://live.fanmingming.com/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="China 中国 - regional",Hebei TV 河北卫视
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226406/index.m3u8
+#EXTINF:-1 tvg-id="东南卫视" tvg-name="Southeast TV 东南卫视" tvg-chno="1538" tvg-logo="https://live.fanmingming.com/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="China 中国 - regional",Southeast TV 东南卫视
+http://183.207.255.188/live/program/live/dnwshd/4000000/mnf.m3u8
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="Guangxi TV 广西卫视" tvg-chno="1539" tvg-logo="https://live.fanmingming.com/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="China 中国 - regional",Guangxi TV 广西卫视
+http://221.2.36.34:8888/newlive/live/hls/26/live.m3u8
+#EXTINF:-1 tvg-id="吉林卫视" tvg-name="Jilin TV 吉林卫视" tvg-chno="1540" tvg-logo="https://live.fanmingming.com/tv/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="China 中国 - regional",Jilin TV 吉林卫视
+http://221.213.43.82:8888/newlive/live/hls/35/live.m3u8
+#EXTINF:-1 tvg-id="山西卫视" tvg-name="Shanxi TV 山西卫视" tvg-chno="1541" tvg-logo="https://live.fanmingming.com/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="China 中国 - regional",Shanxi TV 山西卫视
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226392/index.m3u8
+#EXTINF:-1 tvg-id="海南卫视" tvg-name="Hainan TV 海南卫视" tvg-chno="1542" tvg-logo="https://live.fanmingming.com/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="China 中国 - regional",Hainan TV 海南卫视
+http://221.2.36.34:8888/newlive/live/hls/47/live.m3u8
+#EXTINF:-1 tvg-id="厦门卫视" tvg-name="Xiamen TV 厦门卫视" tvg-chno="1543" tvg-logo="https://live.fanmingming.com/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" group-title="China 中国 - regional",Xiamen TV 厦门卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIAMEN/G_XIAMEN.m3u8
+#EXTINF:-1 tvg-id="大湾区卫视" tvg-name="Greater Bay Area TV 大湾区卫视" tvg-chno="1545" tvg-logo="https://live.fanmingming.com/tv/%E5%A4%A7%E6%B9%BE%E5%8C%BA%E5%8D%AB%E8%A7%86.png" group-title="China 中国 - regional",Greater Bay Area TV 大湾区卫视
+http://hsv4dcdn.qnqcdn.net/gdcucc-livod.qn-cdn.gitv.tv/gitv_live/G_NANFANG/G_NANFANG.m3u8
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="Guangdong TV 广东卫视" tvg-chno="1546" tvg-logo="https://live.fanmingming.com/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="China 中国 - regional",Guangdong TV 广东卫视
+https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8
+#EXTINF:-1 tvg-id="第一财经" tvg-name="CBN China Business Network 第一财经" tvg-chno="1555" tvg-logo="https://live.fanmingming.com/tv/%E7%AC%AC%E4%B8%80%E8%B4%A2%E7%BB%8F.png" group-title="China 中国 - regional",CBN China Business Network 第一财经
+http://183.207.255.188/live/program/live/dycjhd/4000000/mnf.m3u8
+#EXTINF:-1 tvg-id="上海新闻综合" tvg-name="Shanghai News 上海新闻综合" tvg-chno="1558" tvg-logo="https://live.fanmingming.com/tv/%E4%B8%8A%E6%B5%B7%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="China 中国 - regional",Shanghai News 上海新闻综合
+http://183.207.255.188/live/program/live/xwzhhd/4000000/mnf.m3u8
+#EXTINF:-1 tvg-id="上海纪实" tvg-name="Shanghai Documentary 上海纪实" tvg-chno="1561" tvg-logo="https://live.fanmingming.com/tv/%E4%B8%8A%E6%B5%B7%E7%BA%AA%E5%AE%9E.png" group-title="China 中国 - regional",Shanghai Documentary 上海纪实
+http://183.207.255.188/live/program/live/jspdhd/4000000/mnf.m3u8
+#EXTINF:-1 tvg-id="金鹰卡通" tvg-name="Golden Eagle Cartoon 金鹰卡通" tvg-chno="1563" tvg-logo="https://live.fanmingming.com/tv/%E9%87%91%E9%B9%B0%E5%8D%A1%E9%80%9A.png" group-title="China 中国 - regional",Golden Eagle Cartoon 金鹰卡通
+http://223.110.245.145/ott.js.chinamobile.com/PLTV/3/224/3221226303/index.m3u8
+#EXTINF:-1 tvg-id="深圳都市" tvg-name="Shenzhen City TV 深圳都市" tvg-chno="1564" tvg-logo="https://live.fanmingming.com/tv/%E6%B7%B1%E5%9C%B3%E9%83%BD%E5%B8%82.png" group-title="China 中国 - regional",Shenzhen City TV 深圳都市
+http://livepull-tcyzb.sztv.com.cn/live/dushi01.m3u8
+#EXTINF:-1 tvg-id="KBS1.kr" tvg-name="KBS 1" tvg-chno="2500" group-title="Korea 한국",KBS 1
+https://1tv.gscdn.kbs.co.kr/1tv_3.m3u8
+#EXTINF:-1 tvg-id="KBS2.kr" tvg-name="KBS 2" tvg-chno="2501" group-title="Korea 한국",KBS 2
+https://2tv.gscdn.kbs.co.kr/2tv_1.m3u8
+#EXTINF:-1 tvg-id="YTN.kr" tvg-name="YTN" tvg-chno="2506" group-title="Korea 한국",YTN
+https://ytnlive.ytn.co.kr/ytn/_definst_/ytnlive_stream_20220426/medialist_9171188557012390620_hls.m3u8
+#EXTINF:-1 tvg-id="TVChosun.kr" tvg-name="TV Chosun TV조선" tvg-chno="2507" group-title="Korea 한국",TV Chosun TV조선
+https://onaircdn.tvchosun.com/origin1/_definst_/tvchosun_s3/chunklist.m3u8
+#EXTINF:-1 tvg-id="ChannelA.kr" tvg-name="Channel A 채널A" tvg-chno="2509" group-title="Korea 한국",Channel A 채널A
+http://channelalive.ktcdn.co.kr/chalivepc/_definst_/atv2/playlist.m3u8
+#EXTINF:-1 tvg-id="KBSDRAMA.kr" tvg-name="KBS Drama KBS드라마" tvg-chno="2511" group-title="Korea 한국",KBS Drama KBS드라마
+https://kbsndrama.gscdn.kbs.co.kr/kbsndrama-02/kbsndrama-02_sd.m3u8
+#EXTINF:-1 tvg-id="EBS1.kr" tvg-name="EBS 1" tvg-chno="2520" group-title="Korea 한국",EBS 1
+https://ebsonair.ebs.co.kr/ebs1familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-id="MBCGwangju.kr" tvg-name="MBC Gwangju 광주MBC (regional)" tvg-chno="2502" group-title="Korea 한국 - regional",MBC Gwangju 광주MBC (regional)
+https://media.kjmbc.co.kr/hls/live/stream/playlist.m3u8
+#EXTINF:-1 tvg-id="KNN.kr" tvg-name="SBS KNN (regional)" tvg-chno="2503" group-title="Korea 한국 - regional",SBS KNN (regional)
+https://stream1.knn.co.kr/hls/9ly4534y7dm2xfa123r2_tv/index.m3u8
